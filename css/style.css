@@ -30,7 +30,7 @@ body {
     font-size: 1.3rem;
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
     height: 150vh;
-    background: linear-gradient(lightblue,white);
+    background: linear-gradient(lightgreen,white);
 }
 
 
@@ -62,5 +62,5 @@ table {
 table, th, td {
     border: 1px solid;
     background-color: white;
-    
+
 }
